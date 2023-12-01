@@ -1,3 +1,5 @@
+# Setup Code Style Guidelines
+
 ## Code Style
 * The following Code Style should be used in order to contribute to the project: [Code style here](https://google.github.io/styleguide/javaguide.html)
 * Code should be well documented with Javadocs
